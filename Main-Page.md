@@ -23,7 +23,7 @@ The `Actions List` contains the following reservations within the selected Clust
 * Your reservations
 * Reservations that you are allowed to edit (AMC)
 
-Clicking on a Reservation will open the Reservation Editor.
+Clicking on a Reservation in the `Actions List` will open the [Reservation Editor](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Reservation-Editor).
 
 ...
 
