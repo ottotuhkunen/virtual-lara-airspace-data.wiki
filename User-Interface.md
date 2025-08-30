@@ -5,3 +5,4 @@
 3. Main Page
 4. Reservation Editor
 5. Network Events
+6. Event Editor
