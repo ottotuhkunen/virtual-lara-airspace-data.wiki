@@ -13,7 +13,7 @@
 - **[Creating and Editing Events]()**
 
 ### 🎧 [AMC Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/AMC-Manual)
-- ****
+- **...**
 
 ### ⚙️ [Housekeeper Manual](https://ottotuhkunen.github.io/virtual-lara-airspace-data/)
 
