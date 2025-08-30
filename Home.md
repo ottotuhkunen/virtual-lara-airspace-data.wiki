@@ -1,5 +1,7 @@
 ![Virtual LARA](https://wiki.vatsim-scandinavia.org/uploads/images/gallery/2025-08/lara.jpg)
 
+$\color{red}{\textsf{This Manual is not complete!}}$
+
 # Virtual LARA
 
 V-LARA is a web-based tool for **Simulating Airspace Reservations**, inspired by its real-life counterpart. It provides VATSIM controllers, pilots, and vSO organizations with interactive Area Reservations, combining features of the LARA Web Booking Client (WBC) and the Airspace Management Cell (AMC) Working Position into a single application.
