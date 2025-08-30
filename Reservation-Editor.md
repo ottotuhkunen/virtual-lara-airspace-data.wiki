@@ -31,6 +31,9 @@ The editability and possible actions depends on the User Role and Activation Tim
 ...
 
 
+# Validation
+
+...
 
 # Drafts
 
