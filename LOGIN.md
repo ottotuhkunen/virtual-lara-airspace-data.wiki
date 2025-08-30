@@ -20,16 +20,16 @@ After successful authentication, the access to V-LARA is granted.
 
 If the login process fails, the error message will be displayed below the login button.
 
-* `$\color{red}{\textsf{Login Failed. If problems presist, please contact your system administrator.}}$`
+* $\color{red}{\textsf{Login Failed. If problems presist, please contact your system administrator.}}$
 
 ## Cluster Status
 
 Each Cluster has one of the following Status Indicators:
 
-* `$\color{green}{\textsf{Operational}}$`
-* `$\color{red}{\textsf{Not Operational}}$`
-* `$\color{orange}{\textsf{Under Development}}$`
-* `$\color{violet}{\textsf{Test Environment}}$`
+* $\color{green}{\textsf{Operational}}$
+* $\color{red}{\textsf{Not Operational}}$
+* $\color{orange}{\textsf{Under Development}}$
+* $\color{violet}{\textsf{Test Environment}}$
 
 Users may test reservation the functionality in the `Test Environment`.
 
