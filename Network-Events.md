@@ -18,6 +18,14 @@ Open the `Network Events Window` by clicking on the Calendar Icon in the Top Men
 
 * The Archived Events table includes all Events with Status `Cancelled` or `Completed`
 
+## Event Editor
+
+The `Event Editor` can be opened by clicking on the `CREATE EVENT` button, or by clicking on the Edit button for an existing event (<img width="22" height="22" alt="Edit Event" src="https://github.com/user-attachments/assets/7bb438a6-ec21-4a5b-a5e8-14bee0e6c193" />).
+
+- Event Editor
+
+...
+
 ## Event Detail Page
 
 Check the detailed event information by clicking on the Event Name in the table
