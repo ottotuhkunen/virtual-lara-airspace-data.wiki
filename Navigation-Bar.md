@@ -43,4 +43,4 @@ The status icon can display one of three states:
 
 <img width="495" height="166" alt="Logout Confirmation Modal" src="https://github.com/user-attachments/assets/9e47ea95-5470-4302-a534-064a4c12edb0" />
 
-* The Cluster can be changed only via the `Login Page`.
+* The Cluster can be changed only via the `Login Page`
