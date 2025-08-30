@@ -9,10 +9,11 @@
 - **[Event Editor](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Event-Editor)**
 
 ### 🛩️ [Pilot Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Pilot-Manual)
-- **...**
+- **[Creating and Editing Reservations]()**
+- **[Creating and Editing Events]()**
 
 ### 🎧 [AMC Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/AMC-Manual)
-- **...**
+- ****
 
 ### ⚙️ [Housekeeper Manual](https://ottotuhkunen.github.io/virtual-lara-airspace-data/)
 
