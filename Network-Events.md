@@ -26,4 +26,6 @@ Check the detailed event information by clicking on the Event Name in the table
 
 Event Details are shown in the same way as EuroControl Network Events
 
+### Example of Detailed Event Information
+
 * https://lara.lusep.fi/#/events/3
