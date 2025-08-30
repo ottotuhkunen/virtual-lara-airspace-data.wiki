@@ -93,5 +93,10 @@ By clicking on the `CANCEL RESERVATION` button, a text box will appear to give t
 
 # Drafts
 
-...
+Anyone can save the created reservation as a `Draft`. Only new reservations can be saved.
+
+To load a draft, click on the `LOAD DRAFT` button at the top of the `Reservation Editor`. It will open up the `Load from Draft Window`, which contains all your personal drafts for the selected Cluster.
+
+<img width="498" height="192" alt="Load from Draft Window" src="https://github.com/user-attachments/assets/bbb3d46b-b89c-4197-b8d2-6b7c12e4624f" />
+
 
