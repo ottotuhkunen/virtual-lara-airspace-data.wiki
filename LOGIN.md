@@ -26,9 +26,10 @@ If the login process fails, the error message will be displayed below the login 
 
 Each Cluster has one of the following Status Indicators:
 
-* <code style="color : green">Operational</code>
+* $\color{#f00}{\textsf{Operational}}$
 * `Not Operational`
 * Under Development
 * Test Environment
+
 
 
