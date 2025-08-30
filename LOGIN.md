@@ -31,5 +31,5 @@ Each Cluster has one of the following Status Indicators:
 * $\color{orange}{\textsf{Under Development}}$
 * $\color{violet}{\textsf{Test Environment}}$
 
-
+Users may test reservation the functionality in the `Test Environment`.
 
