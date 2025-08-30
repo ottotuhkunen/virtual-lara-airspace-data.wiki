@@ -14,17 +14,13 @@ Open the `Network Events Window` by clicking on the Calendar Icon in the Top Men
 * Events can take place even though the Event is not confirmed. A confirmed event indicates that the Cluster Housekeepers are aware of the upcoming event. They can add comments and map the Network Imapact by planning the possible Restrictions for non-participating flights.
 * Cluster Housekeepers are not able to edit other details of the Event.
 
+To create or edit events, click on the `CREATE EVENT` button, or the Edit button for an existing event (<img width="22" height="22" alt="Edit Event" src="https://github.com/user-attachments/assets/7bb438a6-ec21-4a5b-a5e8-14bee0e6c193" />).
+
+> Check Event Editor page for more details on how to create events
+
 ## Archived Events
 
 * The Archived Events table includes all Events with Status `Cancelled` or `Completed`
-
-## Event Editor
-
-The `Event Editor` can be opened by clicking on the `CREATE EVENT` button, or by clicking on the Edit button for an existing event (<img width="22" height="22" alt="Edit Event" src="https://github.com/user-attachments/assets/7bb438a6-ec21-4a5b-a5e8-14bee0e6c193" />).
-
-- Event Editor
-
-...
 
 ## Event Detail Page
 
