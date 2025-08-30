@@ -1,6 +1,6 @@
 # [Virtual LARA](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki)
 
-* [User Interface](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/User-Interface)
+## [User Interface](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/User-Interface)
   * [Login](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Login)
   * [Navigation Bar](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Navigation-Bar)
   * [Main Page](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Main-Page)
