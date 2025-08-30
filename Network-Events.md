@@ -1,6 +1,19 @@
 # What are Network Events?
 
-...
+In the context of this application, Network Events are special activities or situations that may temporarily affect how airspace is used and how traffic flows are managed. They are inspired by Eurocontrol’s real-world Network Events, but adapted for VATSIM simulation purposes.
+
+## A Network Event can be thought of as:
+
+* Something that increases demand in a given area (often due to a Military Event)
+* Something that shifts traffic flows for a period of time (restricted airspace)
+
+Events may include descriptive text, supporting documents, charts, images, links, or comments.
+
+**Possible activities or measures:**
+* Within an event, additional “activities” may be defined (e.g., runway closures, staffing limitations, or traffic restrictions).
+
+**Potential impact:**
+* Events may affect traffic demand, controller workload, airspace availability, or flight efficiency.
 
 # Network Events Window
 
