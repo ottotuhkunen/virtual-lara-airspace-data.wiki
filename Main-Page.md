@@ -5,15 +5,29 @@ The Main Page is devided into three sections:
 
 # Reservations List
 
-...
+The `Reservations List` contains all airspace reservations within the selected Cluster (FIR).
+
 
 ## GANTT Chart
+
+The reservations can also be viewed on a timeline. 
+
+The GANTT Chart is still under development.
 
 ...
 
 # Actions List
 
+The `Actions List` contains the following reservations within the selected Cluster:
+
+* Your reservations
+* Reservations that you are allowed to edit (AMC)
+
+Clicking on a Reservation will open the Reservation Editor.
+
 ...
+
+
 
 # Map Display
 
