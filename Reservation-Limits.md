@@ -1,5 +1,11 @@
 # Reservation Validation
 
+The airspace reservations are validated by the system prior submitting the Reservation. In case the validation fails, the `Validation Error Message` will be displayed at the bottom of the `Reservation Editor`.
+
+<img width="797" height="150" alt="Validation Error" src="https://github.com/user-attachments/assets/67181d11-6855-4875-811a-8da45ac08ab7" />
+
+
+
 ## Required Fields
 
 All fields except Event and Remarks are mandatory:
