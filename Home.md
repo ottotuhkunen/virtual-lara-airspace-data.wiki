@@ -12,7 +12,10 @@ Enjoy **Seamless integration with the TopSky plugin** for realistic simulation o
 
 V-LARA will have different functionalities based on your role. The role is determined automatically once logged in to V-LARA. If you have logged on as a controller, you will have access to the `AMC Role` in the respective Cluster (FIR).
 
-* 🖥️ [User Interface](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/User-Interface)
-* 🛩️ [Pilot Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Pilot-Manual)
-* 🎧 [AMC Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/AMC-Manual)
-* ⚙️ [Housekeeper Manual](https://ottotuhkunen.github.io/virtual-lara-airspace-data/)
+🖥️ [User Interface](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/User-Interface)
+
+🛩️ [Pilot Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Pilot-Manual)
+
+🎧 [AMC Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/AMC-Manual)
+
+⚙️ [Housekeeper Manual](https://ottotuhkunen.github.io/virtual-lara-airspace-data/)
