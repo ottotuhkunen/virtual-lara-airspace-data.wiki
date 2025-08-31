@@ -33,6 +33,6 @@ Generate a Flight Plan with correctly formatted information in order for ATC to 
 
 Pilots can edit their reservation until 30 minutes before the reservation starts. After that, only ATC is able to make changes to your reservation.
 
-The Reservation Status will remain in Pending Status until the responsible ATC activates your reservation. The activation is not necessary to conduct your flight. Pilots may still use the airspace even though the ATC has not activated the reservation. This typically happens when there is no ATC coverage at your Reserved Area.
+The Reservation Status will remain as Pending until the responsible ATC activates your reservation. The activation is not necessary to conduct your flight. Pilots may still use the airspace even though the ATC has not activated the reservation. This typically happens when there is no ATC coverage at your Reserved Area.
 
 Please cancel the reservation if you are not intending to use the airspace. ATC will normally cancel your reservation once the activity in your reserved area has ended.
