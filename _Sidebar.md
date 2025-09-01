@@ -14,7 +14,7 @@
 - **[Create and Edit Event](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Create-and-Edit-Event)**
 
 ### 🎧 [AMC Manual](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/AMC-Manual)
-- **[Handling Reservations]()**
+- **[Handling Reservations](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Handling-Reservations)**
 
 ### ⚙️ [Housekeeper Manual](https://ottotuhkunen.github.io/virtual-lara-airspace-data/)
 
