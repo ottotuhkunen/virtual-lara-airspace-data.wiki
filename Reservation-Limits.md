@@ -49,3 +49,7 @@ Reservation times must comply with activation rules of each selected airspace:
 * The total number of active reservations in the Cluster cannot exceed the local limit
 * A single reservation cannot include more than the maximum allowed areas
 * The reserved altitude block must remain within the defined lower and upper flight levels for each airspace (if enabled locally)
+
+---
+
+[![next-page](https://img.shields.io/badge/Create%20and%20Edit%20Event-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Create-and-Edit-Event)
