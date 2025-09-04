@@ -99,4 +99,6 @@ To load a draft, click on the `LOAD DRAFT` button at the top of the `Reservation
 
 <img width="498" height="192" alt="Load from Draft Window" src="https://github.com/user-attachments/assets/bbb3d46b-b89c-4197-b8d2-6b7c12e4624f" />
 
+---
 
+[![next-page](https://img.shields.io/badge/Network%20Events-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Network-Events)
