@@ -46,3 +46,8 @@ Event Details are shown in the same way as EuroControl Network Events
 ### Example of Detailed Event Information
 
 * https://lara.lusep.fi/#/events/3
+
+---
+
+[![next-page](https://img.shields.io/badge/Event%20Editor-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Event-Editor)
+
