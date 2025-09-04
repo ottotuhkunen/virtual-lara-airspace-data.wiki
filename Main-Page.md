@@ -61,3 +61,8 @@ Note! The Color Codes are different on the `Map Display` than in the `Reservatio
 * Active → Red fill color 
 
 Cancelled reservations are not shown on the map.
+
+---
+
+[![next-page](https://img.shields.io/badge/Reservation%20Editor-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Reservation-Editor)
+
