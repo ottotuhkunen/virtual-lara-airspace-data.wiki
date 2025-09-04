@@ -33,4 +33,7 @@ Each Cluster has one of the following Status Indicators:
 
 Users may test reservation the functionality in the `Test Environment`.
 
-[![next-page](https://img.shields.io/badge/Navigation%20Bar-%E2%96%BA-blue)
+![Static Badge](https://img.shields.io/badge/:badgeContent)
+
+
+[![next-page](https://img.shields.io/badge/Navigation%20Bar-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Navigation-Bar)
