@@ -36,3 +36,7 @@ Pilots can edit their reservation until 30 minutes before the reservation starts
 The Reservation Status will remain as Pending until the responsible ATC activates your reservation. The activation is not necessary to conduct your flight. Pilots may still use the airspace even though the ATC has not activated the reservation. This typically happens when there is no ATC coverage at your Reserved Area.
 
 Please cancel the reservation if you are not intending to use the airspace. ATC will normally cancel your reservation once the activity in your reserved area has ended.
+
+---
+
+[![next-page](https://img.shields.io/badge/Reservation%20Limits-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Reservation-Limits)
