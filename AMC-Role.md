@@ -18,3 +18,7 @@ The following ATC Position Callsign Suffixes are valid:
 * _RDO
 * _TMU
 * _FMP
+
+---
+
+[![next-page](https://img.shields.io/badge/Handling%20Reservations-%E2%96%BA-blue)](https://github.com/ottotuhkunen/virtual-lara-airspace-data/wiki/Handling-Reservations)
